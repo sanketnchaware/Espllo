@@ -1,15 +1,26 @@
 @import "tailwindcss";
 
 .debug {
-  @apply border-red-500  border;
+  @apply border-red-500 border;
+}
+
+@theme {
+
+  --color-beige: #FBEDD3;
+  --color-cream: #F9F5EA;
+  --color-rose: #ECDFDB;
+  --color-taupe: #AA9B93;
+  --color-dark: #0C0D12;
 }
 
 h1 {
   @apply text-6xl font-bold leading-relaxed;
 }
+
 h2 {
   @apply text-4xl font-semibold leading-snug;
 }
+
 h3 {
   @apply text-2xl font-semibold leading-snug;
 }
